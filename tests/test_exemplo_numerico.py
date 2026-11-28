@@ -1,8 +1,8 @@
 """
-Teste de corretude da MLP usando o PDF oficial:
+Teste de corretude da MLP:
 docs/especificacao/exemplo_numerico_MLP.pdf.
 
-Configuração exata do PDF:
+Configuração exata:
     - Arquitetura: n=2 entradas, p=3 escondidos, m=2 saídas
     - Ativação: sigmoide_binaria
     - Taxa de aprendizado: alpha = 0.5
@@ -28,7 +28,7 @@ from mlp.visualizacao import PASTA_RESULTADOS
 
 
 def _criar_mlp_pdf():
-    """Instancia a MLP com os pesos iniciais exatos da Seção 3 do PDF."""
+    """Instancia a MLP com os pesos iniciais exatos."""
     mlp = MLP(
         n_entradas=2,
         n_escondidos=3,
@@ -72,32 +72,32 @@ def _salvar_resumo_validacao_pdf(z, y, W_obtido, V_obtido):
 
     linhas = [
         "=" * 68,
-        "VALIDAÇÃO NUMÉRICA DA MLP CONTRA O PDF OFICIAL (EXEMPLO NUMÉRICO)",
+        "VALIDAÇÃO NUMÉRICA DA MLP (EXEMPLO NUMÉRICO)",
         "=" * 68,
         f"z obtido (escondida) : {np.round(z, 4)}",
-        f"z esperado (PDF)     : {z_esp}",
+        f"z esperado    : {z_esp}",
         "",
         f"y obtido (saída)     : {np.round(y, 4)}",
-        f"y esperado (PDF)     : {y_esp}",
+        f"y esperado    : {y_esp}",
         "",
         "W após 1 passo (obtido):",
         f"{np.round(W_obtido, 4)}",
-        "W esperado (PDF):",
+        "W esperado:",
         f"{W_esp}",
         "",
         "V após 1 passo (obtido):",
         f"{np.round(V_obtido, 4)}",
-        "V esperado (PDF):",
+        "V esperado:",
         f"{V_esp}",
         "",
-        "Status: ✔ TODOS OS VALORES BATEM COM O PDF (tolerância atol=1e-3)!",
+        "Status: ✔ TODOS OS VALORES BATEM COM O ESPERADO (tolerância atol=1e-3)!",
         "=" * 68,
     ]
     caminho.write_text("\n".join(linhas) + "\n", encoding="utf-8")
 
 
 def test_feedforward_pdf():
-    """Valida a etapa de ida (Passos 3 a 5 da Fausett) contra a Seção 3.1 do PDF."""
+    """Valida a etapa de ida."""
     mlp = _criar_mlp_pdf()
     x_bias = np.array([1.0, 1.0, 1.0])
 

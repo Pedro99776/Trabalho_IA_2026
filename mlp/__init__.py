@@ -1,7 +1,7 @@
 """
-Pacote `mlp` – motor de cálculo da rede neural (Parte 1 do trabalho).
+Pacote "mlp" – motor de cálculo da rede neural.
 
-Integrantes: <nome> (nº USP), <nome> (nº USP), ...
+Integrante: Pedro Henrique Marchi de Freitas Branco - 1243075
 
 Módulos:
     mlp            – MLP com 1 camada escondida + backpropagation, CamadaUnica, ParadaAntecipada

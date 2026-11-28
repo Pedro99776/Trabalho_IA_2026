@@ -1,13 +1,10 @@
 """
-Passo 4 de 4 (CARACTERES COMPLETO): tempo de treino e matrizes de confusão em condições diferentes.
+hardware e tempo de treino mudando p, alpha e o número de épocas: matrizes de confusão do mesmo teste em condições diferentes (com e sem parada antecipada,
+rede pequena e passo grande demais)
 
-Slide 9: hardware e tempo de treino mudando p, alpha e o número de épocas.
-Slide 12: matrizes de confusão do mesmo teste em condições diferentes (com e sem parada antecipada,
-rede pequena e passo grande demais).
-
-Os treinos rodam um de cada vez, num processo só, para os tempos poderem ser comparados.
-A divisão é a mesma do modelo final: 936 treino / 182 validação / 208 teste (seed 50).
-O teste aqui só é usado para comparar as condições, nenhuma escolha é feita com ele.
+Os treinos rodam um de cada vez, num processo só, para os tempos poderem ser comparados
+A divisão é a mesma do modelo final: 936 treino / 182 validação / 208 teste (seed 50)
+O teste aqui só é usado para comparar as condições, nenhuma escolha é feita com ele
 """
 
 from pathlib import Path
@@ -59,7 +56,7 @@ PASTA_SAIDA = PASTA_RESULTADOS / "caracteres_completo" / "variacoes"
 
 
 def descrever_hardware():
-    # Informações da máquina, para o slide 9
+    # Informações da máquina
     return dict(
         cpu=CPU_NOME,
         nucleos_logicos=os.cpu_count(),
@@ -186,7 +183,7 @@ def executar():
 
 
 def plotar_tempos(res_p, res_alpha, res_ep, caminho):
-    # Três gráficos do slide 9: tempo x p, tempo x alpha e tempo x épocas (com a acurácia de teste)
+    # Três gráficos: tempo x p, tempo x alpha e tempo x épocas (com a acurácia de teste)
     fig, eixos = plt.subplots(1, 3, figsize=(15, 4.6), constrained_layout=True)
 
     def barras(ax, rotulos, lista, titulo, xlabel):

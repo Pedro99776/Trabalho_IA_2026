@@ -1,13 +1,11 @@
 """
-Passo 1 de 4 (CARACTERES COMPLETO): primeira busca de hiperparâmetros.
-
 Testa todas as combinações de p, alpha e ativação com uma divisão só (seed 50) e escolhe
 pela acurácia de validação. Aqui deu empate entre algumas configurações (92,9% de validação),
-e por isso o passo 2 (caracteres_2_estudos.py) repete cada variação 15 vezes.
-O modelo usado no vídeo é o do passo 3 (caracteres_3_modelo_final.py).
+e por isso o passo 2 (caracteres_2_estudos.py) repete cada variação 15 vezes
+O modelo usado no vídeo é o do passo 3 (caracteres_3_modelo_final.py)
 
-Divisão por letra: 36 treino / 7 validação / 8 teste (936 / 182 / 208).
-O teste só é usado no final, para mostrar o resultado da melhor configuração.
+Divisão por letra: 36 treino / 7 validação / 8 teste (936 / 182 / 208)
+O teste só é usado no final, para mostrar o resultado da melhor configuração
 """
 
 from pathlib import Path

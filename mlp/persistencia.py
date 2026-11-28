@@ -1,5 +1,5 @@
 """
-Gravação dos arquivos de saída pedidos na especificação do trabalho.
+Gravação dos arquivos de saída.
 
 Salva em resultados/<experimento>/<subpasta>/ (ex.: resultados/caracteres_completo/modelo_final/) :
     hiperparametros.json     arquitetura (n, p, m) + inicialização + alpha, épocas, seed...

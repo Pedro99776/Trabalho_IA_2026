@@ -1,21 +1,18 @@
 """
-Passo 2 de 4 (CARACTERES COMPLETO): estudos com cada variação repetida 15 vezes.
-
-Na busca inicial (passo 1) algumas configurações empataram, e com uma divisão só não dava
+Na busca inicial algumas configurações empataram, e com uma divisão só não dava
 para saber se a diferença era real ou sorte. Aqui cada variação é treinada 15 vezes:
-3 divisões diferentes de treino/validação x 5 seeds de pesos iniciais.
+3 divisões diferentes de treino/validação x 5 seeds de pesos iniciais
 
 - O teste (as 208 imagens do passo 1) fica de fora: os estudos usam só as outras 1118 (43 por letra),
-  divididas em 36 treino / 7 validação por letra.
+  divididas em 36 treino / 7 validação por letra
 - A base é: sigmoide bipolar, 26 saídas, com bias, p = 60, pesos "auto", alpha = 0.05,
-  parada antecipada com paciência 30. Cada estudo muda um fator por vez em relação a ela.
-- Como as 15 repetições usam as mesmas seeds para todas as opções, dá para comparar par a par.
+  parada antecipada com paciência 30. Cada estudo muda um fator por vez em relação a ela
+- Como as 15 repetições usam as mesmas seeds para todas as opções, dá para comparar par a par
   Uma opção só conta como "melhor" ou "pior" quando a diferença média para a base é maior que
-  duas vezes a incerteza dessa média (desvio das 15 diferenças dividido por raiz de 15).
-  Se não passar disso, conta como "igual".
+  duas vezes a incerteza dessa média (desvio das 15 diferenças dividido por raiz de 15)
+  Se não passar disso, conta como "igual"
 
 A configuração escolhida aqui é a usada em caracteres_3_modelo_final.py.
-Para um teste rápido (sem rodar tudo): python experimentos/caracteres_2_estudos.py --check
 """
 
 from dataclasses import dataclass, asdict

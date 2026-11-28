@@ -150,7 +150,7 @@ def executar_treino(modelo, X, t, atualizar_amostra, X_val=None, t_val=None,
             if parada is not None:
                 parar = parada.atualizar(erro_val, epoca, modelo.V, modelo.W)
 
-        # Mostra o progresso a cada `verbose` épocas
+        # Mostra o progresso a cada "verbose" épocas
         if verbose and (epoca == 0 or (epoca + 1) % verbose == 0):
             msg = f"Época {epoca + 1:>4} | erro treino = {erro_epoca:10.4f} (médio: {erro_epoca / len(X):.5f})"
             if validar:
@@ -166,7 +166,7 @@ def executar_treino(modelo, X, t, atualizar_amostra, X_val=None, t_val=None,
             break
 
     # Com parada antecipada, volta para os pesos da melhor época
-    # (quando o treino para, a rede já está `paciencia` épocas depois dela)
+    # (quando o treino para, a rede já está "paciencia" épocas depois dela)
     if parada is not None and parada.melhores_pesos is not None:
         V_best, W_best = parada.melhores_pesos
         if V_best is not None:

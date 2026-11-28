@@ -1,17 +1,15 @@
 """
-Passo 3 de 4 (CARACTERES COMPLETO): modelo final, o que aparece no vídeo.
-
-Configuração escolhida nos estudos do passo 2 (que nunca usaram o teste):
+Configuração escolhida nos estudos (que nunca usaram o teste):
 sigmoide bipolar, 26 saídas (uma por letra) com alvos -1/1, com bias, p = 60, alpha = 0.05,
-pesos iniciais "auto" e parada antecipada com paciência 30 (máximo 500 épocas).
+pesos iniciais "auto" e parada antecipada com paciência 30 (máximo 500 épocas)
 
-1. Modelo principal: 36 treino / 7 validação / 8 teste por letra (936 / 182 / 208), seed 50.
+1. Modelo principal: 36 treino / 7 validação / 8 teste por letra (936 / 182 / 208), seed 50
    Testado no teste oficial (208 imagens do X.npy) e nos dois CSVs que o grupo criou:
-   novos testes (260, letras deslocadas e com ruído) e novas fontes (258).
-2. O mesmo modelo treinado com 5 seeds (50 a 54), para ver o quanto o resultado varia.
-   O teste oficial fica sempre o mesmo; só muda a divisão entre treino e validação.
+   novos testes (260, letras deslocadas e com ruído) e novas fontes (258)
+2. O mesmo modelo treinado com 5 seeds (50 a 54), para ver o quanto o resultado varia
+   O teste oficial fica sempre o mesmo; só muda a divisão entre treino e validação
 3. Complemento: treino com a base inteira (1144 treino / 182 validação, sem teste oficial),
-   avaliado só nos CSVs do grupo, para ver se mais dados de treino ajudam.
+   avaliado só nos CSVs do grupo, para ver se mais dados de treino ajudam
 """
 
 from pathlib import Path
@@ -520,7 +518,7 @@ def executar(pasta_saida=None):
         diferencas[ch] = res5_c[ch]["media"] - res5_p[ch]["media"]
         print(f"  {nome:<13}: {diferencas[ch]:+.2f} pontos")
 
-    # 4. Arquivos do modelo principal (seed 50) na raiz da pasta: são os pedidos na especificação
+    # 4. Arquivos do modelo principal (seed 50) na raiz da pasta:
     av_of50 = r_p50["avaliacoes"]["teste_oficial"]
     extras_principal = dict(
         papel_modelo="modelo principal (o do vídeo)",

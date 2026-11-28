@@ -1,11 +1,3 @@
-"""
-Utilitário de execução paralela com ProcessPoolExecutor para estudos comparativos.
-
-Requisitos no Windows (`spawn`):
-  - `funcao` deve ser uma função definida no nível superior de um módulo importável;
-  - A chamada deve estar protegida por `if __name__ == "__main__":`.
-"""
-
 from concurrent.futures import ProcessPoolExecutor
 import os
 
@@ -18,12 +10,12 @@ _VARS_THREADS_BLAS = (
 
 
 def executar_em_paralelo(funcao, tarefas, n_workers=None):
-    """
-    Executa `funcao(item)` sobre `tarefas`, mantendo a ordem original dos resultados.
 
-    Se `n_workers == 1` ou houver até 1 tarefa, roda sequencialmente sem abrir pool.
-    Caso contrário, define threads BLAS = 1 nos processos filhos para evitar oversubscription.
-    """
+    # Executa "funcao(item)" sobre "tarefas", mantendo a ordem original dos resultados.
+
+    # Se "n_workers == 1" ou houver até 1 tarefa, roda sequencialmente sem abrir pool.
+    # Caso contrário, define threads BLAS = 1 nos processos filhos
+    
     lista_tarefas = list(tarefas)
     if not lista_tarefas:
         return []

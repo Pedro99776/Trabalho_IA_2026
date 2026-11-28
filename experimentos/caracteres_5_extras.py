@@ -5,7 +5,7 @@ Passo extra (CARACTERES COMPLETO): validação cruzada em 5 partes e ambiente ma
    5 partes, separadas por letra. São as mesmas 5 partes do estudo de recortes do passo 2.
    Cada parte vira validação uma vez e as outras 4 viram treino, com 3 seeds de pesos iniciais.
    Juntando as 5 partes, cada uma das 1118 imagens é validada uma vez, o que dá uma matriz geral.
-2. Ambiente mais difícil (slide 11): na base normal a validação quase não sobe, então a parada
+2. Ambiente mais difícil: na base normal a validação quase não sobe, então a parada
    antecipada quase não muda nada. Aqui o problema fica mais difícil de dois jeitos:
    - ruído: troca a cor de 5%, 10%, 20% ou 30% dos pixels de cada imagem. O ruído de cada imagem é
      sorteado uma vez só, então a rede consegue decorar o ruído das imagens de treino;
