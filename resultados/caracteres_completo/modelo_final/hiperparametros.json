@@ -1,0 +1,68 @@
+{
+  "n_entradas": 120,
+  "n_escondidos": 60,
+  "n_saidas": 26,
+  "ativacao_escondida": "sigmoide_bipolar",
+  "ativacao_saida": "sigmoide_bipolar",
+  "alpha": 0.05,
+  "epocas_max": 500,
+  "seed": 50,
+  "limite_pesos": "auto",
+  "inicializacao": "uniforme",
+  "usar_bias": true,
+  "papel_modelo": "modelo principal (o do vídeo)",
+  "criterio_parada": {
+    "tipo": "parada antecipada pelo erro de validação",
+    "paciencia": 30,
+    "min_delta": 0.0001
+  },
+  "epocas_executadas": 51,
+  "melhor_epoca": 21,
+  "tempo_treino_s": 2.47,
+  "divisao": {
+    "por_letra": [
+      36,
+      7,
+      8
+    ],
+    "seed": 50
+  },
+  "erro_quadratico_medio_seed50": {
+    "treino": 0.04655,
+    "validacao": 0.29255,
+    "teste_oficial": 0.27443
+  },
+  "acuracia_seed50": {
+    "treino": 98.61,
+    "validacao": 92.86,
+    "teste_oficial": 91.83,
+    "teste_oficial_ineditas": 90.96,
+    "novos_testes": 83.85,
+    "fontes_novos_testes": 94.96
+  },
+  "media_5_seeds": {
+    "seeds": [
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "teste_oficial": {
+      "media": 93.27,
+      "desvio": 1.13
+    },
+    "novos_testes": {
+      "media": 83.23,
+      "desvio": 1.73
+    },
+    "fontes_novos_testes": {
+      "media": 95.58,
+      "desvio": 0.85
+    }
+  },
+  "diferenca_complemento_menos_principal": {
+    "novos_testes": 0.62,
+    "fontes_novos_testes": 0.47
+  }
+}

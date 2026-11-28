@@ -1,0 +1,53 @@
+{
+  "n_entradas": 120,
+  "n_escondidos": 60,
+  "n_saidas": 26,
+  "ativacao_escondida": "sigmoide_bipolar",
+  "ativacao_saida": "sigmoide_bipolar",
+  "alpha": 0.05,
+  "epocas_max": 500,
+  "seed": 50,
+  "limite_pesos": "auto",
+  "inicializacao": "uniforme",
+  "usar_bias": true,
+  "papel_modelo": "complemento: treino com a base inteira (1144 treino / 182 validação)",
+  "criterio_parada": {
+    "tipo": "parada antecipada pelo erro de validação",
+    "paciencia": 30,
+    "min_delta": 0.0001
+  },
+  "epocas_executadas": 65,
+  "melhor_epoca": 35,
+  "tempo_treino_s": 3.76,
+  "divisao": {
+    "por_letra": [
+      44,
+      7,
+      0
+    ],
+    "seed": 50
+  },
+  "acuracia_seed50": {
+    "treino": 99.04,
+    "validacao": 92.86,
+    "novos_testes": 84.62,
+    "fontes_novos_testes": 96.51
+  },
+  "media_5_seeds": {
+    "seeds": [
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "novos_testes": {
+      "media": 83.85,
+      "desvio": 1.36
+    },
+    "fontes_novos_testes": {
+      "media": 96.05,
+      "desvio": 0.69
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "n_entradas": 120,
+  "n_escondidos": 90,
+  "n_saidas": 26,
+  "ativacao_escondida": "sigmoide_binaria",
+  "ativacao_saida": "sigmoide_binaria",
+  "alpha": 0.1,
+  "epocas_max": 500,
+  "seed": 50,
+  "limite_pesos": "auto",
+  "inicializacao": "uniforme",
+  "usar_bias": true,
+  "criterio_parada": {
+    "tipo": "parada antecipada pelo erro de validação",
+    "paciencia": 30,
+    "min_delta": 0.0001
+  },
+  "epocas_executadas": 165,
+  "melhor_epoca": 135,
+  "divisao": {
+    "treino": 936,
+    "validacao": 182,
+    "teste": 208,
+    "por_letra": [
+      36,
+      7,
+      8
+    ],
+    "seed": 50
+  },
+  "grade_busca": {
+    "p": [
+      30,
+      60,
+      90
+    ],
+    "alpha": [
+      0.05,
+      0.1
+    ],
+    "ativacao": [
+      "sigmoide_bipolar",
+      "sigmoide_binaria",
+      "tanh"
+    ]
+  },
+  "acuracia": {
+    "treino": 99.14529914529915,
+    "validacao": 92.85714285714286,
+    "teste": 94.71153846153845,
+    "teste_ineditas": 94.14893617021278,
+    "n_teste_ineditas": 188
+  }
+}

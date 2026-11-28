@@ -1,0 +1,45 @@
+=== HARDWARE ===
+  cpu             : AMD Ryzen 5 7600 6-Core Processor 3.80 GHz
+  nucleos_logicos : 12
+  sistema         : Windows 11
+  python          : 3.14.6
+  numpy           : 2.5.5
+  observacao      : treinos em 1 processo, um de cada vez, só CPU
+
+Divisão: treino 936 | validação 182 | teste 208
+
+=== TEMPO x NEURÔNIOS NA CAMADA ESCONDIDA (alpha = 0.05, parada antecipada) ===
+  p=10   alpha=0.05  sigmoide_bipolar  ES   | épocas= 75 (melhor  45) | tempo=  2.94 s ( 39.2 ms/época) | val= 73.6% | teste= 64.4% | erro teste=1.0352
+  p=30   alpha=0.05  sigmoide_bipolar  ES   | épocas= 64 (melhor  34) | tempo=  2.77 s ( 43.3 ms/época) | val= 89.6% | teste= 90.9% | erro teste=0.3166
+  p=60   alpha=0.05  sigmoide_bipolar  ES   | épocas= 51 (melhor  21) | tempo=  2.39 s ( 46.8 ms/época) | val= 92.9% | teste= 91.8% | erro teste=0.2744
+  p=90   alpha=0.05  sigmoide_bipolar  ES   | épocas= 94 (melhor  64) | tempo=  5.18 s ( 55.1 ms/época) | val= 92.3% | teste= 93.8% | erro teste=0.2356
+  p=120  alpha=0.05  sigmoide_bipolar  ES   | épocas= 45 (melhor  15) | tempo=  2.47 s ( 54.9 ms/época) | val= 92.9% | teste= 95.2% | erro teste=0.2759
+
+=== TEMPO x TAXA DE APRENDIZADO (p = 60, parada antecipada) ===
+  p=60   alpha=0.01  sigmoide_bipolar  ES   | épocas= 96 (melhor  66) | tempo=  4.37 s ( 45.5 ms/época) | val= 93.4% | teste= 92.8% | erro teste=0.2864
+  p=60   alpha=0.02  sigmoide_bipolar  ES   | épocas= 96 (melhor  66) | tempo=  4.33 s ( 45.1 ms/época) | val= 93.4% | teste= 92.8% | erro teste=0.2753
+  p=60   alpha=0.1   sigmoide_bipolar  ES   | épocas= 43 (melhor  13) | tempo=  1.96 s ( 45.5 ms/época) | val= 92.3% | teste= 93.8% | erro teste=0.2372
+
+=== TEMPO x NÚMERO DE ÉPOCAS (p = 60, alpha = 0.05, sem parada antecipada) ===
+  p=60   alpha=0.05  sigmoide_bipolar  fixo | épocas= 25 (melhor  25) | tempo=  1.12 s ( 44.9 ms/época) | val= 91.2% | teste= 92.3% | erro teste=0.2717
+  p=60   alpha=0.05  sigmoide_bipolar  fixo | épocas= 50 (melhor  50) | tempo=  2.27 s ( 45.4 ms/época) | val= 90.7% | teste= 93.3% | erro teste=0.2621
+  p=60   alpha=0.05  sigmoide_bipolar  fixo | épocas=100 (melhor 100) | tempo=  4.54 s ( 45.4 ms/época) | val= 90.7% | teste= 93.3% | erro teste=0.2567
+  p=60   alpha=0.05  sigmoide_bipolar  fixo | épocas=200 (melhor 200) | tempo=  9.06 s ( 45.3 ms/época) | val= 90.7% | teste= 92.8% | erro teste=0.2503
+  p=60   alpha=0.05  sigmoide_bipolar  fixo | épocas=500 (melhor 500) | tempo= 22.49 s ( 45.0 ms/época) | val= 91.2% | teste= 93.3% | erro teste=0.2454
+
+=== CONDIÇÕES PARA AS MATRIZES DE CONFUSÃO ===
+  p=60   alpha=0.1   tanh              ES   | épocas= 80 (melhor  50) | tempo=  2.17 s ( 27.1 ms/época) | val= 22.0% | teste= 23.1% | erro teste=1.7754
+
+=== RESUMO DAS MATRIZES (mesmo teste de 208 letras) ===
+  1. Com parada antecipada (modelo final)       acurácia =  91.8% | erro = 0.2744 | épocas = 51
+[IMAGEM SALVA] resultados/caracteres_completo/variacoes/matrizes/matriz_1.png
+  2. Sem parada antecipada (500 épocas)         acurácia =  93.3% | erro = 0.2454 | épocas = 500
+[IMAGEM SALVA] resultados/caracteres_completo/variacoes/matrizes/matriz_2.png
+  3. Rede pequena (p = 10)                      acurácia =  64.4% | erro = 1.0352 | épocas = 75
+[IMAGEM SALVA] resultados/caracteres_completo/variacoes/matrizes/matriz_3.png
+  4. Passo grande demais (tanh, alpha = 0.1)    acurácia =  23.1% | erro = 1.7754 | épocas = 80
+[IMAGEM SALVA] resultados/caracteres_completo/variacoes/matrizes/matriz_4.png
+[IMAGEM SALVA] resultados/caracteres_completo/variacoes/matrizes_condicoes.png
+[IMAGEM SALVA] resultados/caracteres_completo/variacoes/tempo_treino.png
+
+Arquivos gravados em: C:\Users\Pedro\Trabalho_MLP_IA\resultados\caracteres_completo\variacoes

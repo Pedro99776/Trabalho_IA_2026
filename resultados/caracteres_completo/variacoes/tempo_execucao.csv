@@ -1,0 +1,15 @@
+grupo,p,alpha,ativacao,parada_antecipada,epocas_executadas,melhor_epoca,tempo_s,ms_por_epoca,acc_treino,acc_val,acc_teste,erro_teste
+neuronios,10,0.05,sigmoide_bipolar,True,75,45,2.94,39.2,83.44,73.63,64.42,1.03522
+neuronios,30,0.05,sigmoide_bipolar,True,64,34,2.77,43.3,98.93,89.56,90.87,0.31657
+neuronios,60,0.05,sigmoide_bipolar,True,51,21,2.39,46.8,98.61,92.86,91.83,0.27443
+neuronios,90,0.05,sigmoide_bipolar,True,94,64,5.18,55.1,98.82,92.31,93.75,0.23558
+neuronios,120,0.05,sigmoide_bipolar,True,45,15,2.47,54.9,98.08,92.86,95.19,0.27591
+taxa_aprendizado,60,0.01,sigmoide_bipolar,True,96,66,4.37,45.5,98.72,93.41,92.79,0.2864
+taxa_aprendizado,60,0.02,sigmoide_bipolar,True,96,66,4.33,45.1,98.82,93.41,92.79,0.27527
+taxa_aprendizado,60,0.05,sigmoide_bipolar,True,51,21,2.39,46.8,98.61,92.86,91.83,0.27443
+taxa_aprendizado,60,0.1,sigmoide_bipolar,True,43,13,1.96,45.5,98.18,92.31,93.75,0.23721
+epocas_fixas,60,0.05,sigmoide_bipolar,False,25,25,1.12,44.9,98.82,91.21,92.31,0.27175
+epocas_fixas,60,0.05,sigmoide_bipolar,False,50,50,2.27,45.4,99.04,90.66,93.27,0.26206
+epocas_fixas,60,0.05,sigmoide_bipolar,False,100,100,4.54,45.4,99.15,90.66,93.27,0.25669
+epocas_fixas,60,0.05,sigmoide_bipolar,False,200,200,9.06,45.3,99.47,90.66,92.79,0.25034
+epocas_fixas,60,0.05,sigmoide_bipolar,False,500,500,22.49,45.0,99.47,91.21,93.27,0.2454

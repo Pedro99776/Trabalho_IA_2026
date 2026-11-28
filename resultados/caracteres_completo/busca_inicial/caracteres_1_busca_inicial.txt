@@ -1,0 +1,65 @@
+=== DIVISÃO DOS DADOS (por letra) ===
+Total: 1326 amostras de 120 pixels, 26 classes
+Treino    : 936 amostras (36 por letra) -> ajuste dos pesos
+Validação : 182 amostras (7 por letra) -> escolha dos hiperparâmetros e parada antecipada
+Teste     : 208 amostras (8 por letra) -> usado só no final
+Imagens repetidas (iguais pixel a pixel): treino->teste = 20, treino->validação = 12, validação->teste = 4
+
+=== BUSCA DE HIPERPARÂMETROS: 18 combinações (treino + validação) ===
+[ 1/18] p=30  alpha=0.05  sigmoide_bipolar  acc_val= 89.6%  melhor=34  parou=64  (2.7s)
+[ 2/18] p=30  alpha=0.05  sigmoide_binaria  acc_val= 90.1%  melhor=152 parou=182 (6.8s)
+[ 3/18] p=30  alpha=0.05  tanh              acc_val= 84.6%  melhor=26  parou=56  (1.4s)
+[ 4/18] p=30  alpha=0.1   sigmoide_bipolar  acc_val= 88.5%  melhor=39  parou=69  (2.9s)
+[ 5/18] p=30  alpha=0.1   sigmoide_binaria  acc_val= 90.1%  melhor=67  parou=97  (3.6s)
+[ 6/18] p=30  alpha=0.1   tanh              acc_val= 80.2%  melhor=103 parou=133 (3.2s)
+[ 7/18] p=60  alpha=0.05  sigmoide_bipolar  acc_val= 92.9%  melhor=21  parou=51  (2.4s)
+[ 8/18] p=60  alpha=0.05  sigmoide_binaria  acc_val= 91.2%  melhor=327 parou=357 (15.0s)
+[ 9/18] p=60  alpha=0.05  tanh              acc_val= 90.1%  melhor=35  parou=65  (1.9s)
+[10/18] p=60  alpha=0.1   sigmoide_bipolar  acc_val= 92.3%  melhor=13  parou=43  (2.1s)
+[11/18] p=60  alpha=0.1   sigmoide_binaria  acc_val= 91.2%  melhor=207 parou=237 (9.8s)
+[12/18] p=60  alpha=0.1   tanh              acc_val= 22.0%  melhor=50  parou=80  (2.3s)
+[13/18] p=90  alpha=0.05  sigmoide_bipolar  acc_val= 92.3%  melhor=64  parou=94  (4.9s)
+[14/18] p=90  alpha=0.05  sigmoide_binaria  acc_val= 92.9%  melhor=211 parou=241 (11.0s)
+[15/18] p=90  alpha=0.05  tanh              acc_val= 90.7%  melhor=80  parou=110 (3.7s)
+[16/18] p=90  alpha=0.1   sigmoide_bipolar  acc_val= 91.2%  melhor=47  parou=77  (3.9s)
+[17/18] p=90  alpha=0.1   sigmoide_binaria  acc_val= 92.9%  melhor=135 parou=165 (7.7s)
+[18/18] p=90  alpha=0.1   tanh              acc_val= 14.3%  melhor=32  parou=62  (2.0s)
+
+>>> Melhor configuração (pela validação): p=90, alpha=0.1, ativação=sigmoide_binaria, acc_val=92.9% (melhor época: 135)
+
+=== TREINO FINAL (acompanhamento a cada 10 épocas) ===
+Época    1 | erro treino =   464.0892 (médio: 0.49582) | erro val =  86.6464 (médio: 0.47608) | ||ΔV|| = 1.0234 ||ΔW|| = 2.8582
+Época   10 | erro treino =   144.5472 (médio: 0.15443) | erro val =  29.9328 (médio: 0.16447) | ||ΔV|| = 1.0381 ||ΔW|| = 1.0837
+Época   20 | erro treino =    52.1855 (médio: 0.05575) | erro val =  17.1386 (médio: 0.09417) | ||ΔV|| = 0.5472 ||ΔW|| = 0.4871
+Época   30 | erro treino =    26.9637 (médio: 0.02881) | erro val =  13.9690 (médio: 0.07675) | ||ΔV|| = 0.3550 ||ΔW|| = 0.2993
+Época   40 | erro treino =    18.1165 (médio: 0.01936) | erro val =  12.7095 (médio: 0.06983) | ||ΔV|| = 0.2553 ||ΔW|| = 0.1971
+Época   50 | erro treino =    13.3302 (médio: 0.01424) | erro val =  12.9340 (médio: 0.07107) | ||ΔV|| = 0.2082 ||ΔW|| = 0.1631
+Época   60 | erro treino =    10.4100 (médio: 0.01112) | erro val =  12.8487 (médio: 0.07060) | ||ΔV|| = 0.1807 ||ΔW|| = 0.1350
+Época   70 | erro treino =     8.7501 (médio: 0.00935) | erro val =  12.5997 (médio: 0.06923) | ||ΔV|| = 0.1146 ||ΔW|| = 0.0939
+Época   80 | erro treino =     7.8122 (médio: 0.00835) | erro val =  12.5400 (médio: 0.06890) | ||ΔV|| = 0.1443 ||ΔW|| = 0.1044
+Época   90 | erro treino =     7.1999 (médio: 0.00769) | erro val =  12.2765 (médio: 0.06745) | ||ΔV|| = 0.0911 ||ΔW|| = 0.0723
+Época  100 | erro treino =     6.7644 (médio: 0.00723) | erro val =  12.2950 (médio: 0.06755) | ||ΔV|| = 0.0715 ||ΔW|| = 0.0549
+Época  110 | erro treino =     6.4370 (médio: 0.00688) | erro val =  12.3074 (médio: 0.06762) | ||ΔV|| = 0.0682 ||ΔW|| = 0.0533
+Época  120 | erro treino =     5.8653 (médio: 0.00627) | erro val =  12.3509 (médio: 0.06786) | ||ΔV|| = 0.0603 ||ΔW|| = 0.0461
+Época  130 | erro treino =     5.5846 (médio: 0.00597) | erro val =  12.2687 (médio: 0.06741) | ||ΔV|| = 0.0445 ||ΔW|| = 0.0388
+Época  140 | erro treino =     5.3957 (médio: 0.00576) | erro val =  12.3010 (médio: 0.06759) | ||ΔV|| = 0.0407 ||ΔW|| = 0.0363
+Época  150 | erro treino =     5.2299 (médio: 0.00559) | erro val =  12.2972 (médio: 0.06757) | ||ΔV|| = 0.0461 ||ΔW|| = 0.0346
+Época  160 | erro treino =     4.8243 (médio: 0.00515) | erro val =  12.4551 (médio: 0.06843) | ||ΔV|| = 0.0692 ||ΔW|| = 0.0543
+Parada antecipada na época 165 (melhor época: 135)
+
+Pesos restaurados da melhor época de validação: 135
+Acurácia treino    : 99.1%
+Acurácia validação : 92.9%
+
+=== RESULTADO NO CONJUNTO DE TESTE ===
+Acurácia no teste (todas 208): 94.7% (197/208)
+Acurácia nas inéditas (188): 94.1% (177/188)
+Letras com pior acerto: M (75%), D (88%), G (88%), C (88%), I (88%)
+Confusões mais frequentes (real -> prevista): W->Q (1x), R->B (1x), Q->J (1x), M->N (1x), M->H (1x)
+[IMAGEM SALVA] resultados/caracteres_completo/busca_inicial/amostras_letras.png
+[IMAGEM SALVA] resultados/caracteres_completo/busca_inicial/curva_erro.png
+[IMAGEM SALVA] resultados/caracteres_completo/busca_inicial/matriz_confusao.png
+[IMAGEM SALVA] resultados/caracteres_completo/busca_inicial/acuracia_por_letra.png
+[IMAGEM SALVA] resultados/caracteres_completo/busca_inicial/erros_teste.png
+
+Arquivos gravados em: C:\Users\Pedro\Trabalho_MLP_IA\resultados\caracteres_completo\busca_inicial

@@ -1,0 +1,17 @@
+
+=================================================================
+RESULTADO DA PORTA LÓGICA (1 NEURÔNIO): XOR
+=================================================================
+Pesos finais [w0 (bias), w1, w2]: [ 0.087423  0.133669 -0.152096]
+Épocas executadas: 30 | Erro por época: [2.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0]
+Status: ✘ NÃO CONVERGIU (erro não chegou a zero)
+
+--- Teste das 4 Amostras (XOR) ---
+Entrada: (-1, -1) | Alvo: -1 | y_in: +0.1058 | Previsto: +1 | ✘ [ERRO]
+Entrada: (-1, +1) | Alvo: +1 | y_in: -0.1983 | Previsto: -1 | ✘ [ERRO]
+Entrada: (+1, -1) | Alvo: +1 | y_in: +0.3732 | Previsto: +1 | ✔ [OK]
+Entrada: (+1, +1) | Alvo: -1 | y_in: +0.0690 | Previsto: +1 | ✘ [ERRO]
+
+Acurácia Final: 1/4 (25.0%)
+[IMAGEM SALVA] resultados/portas_logicas/neuronio_xor.png
+=================================================================

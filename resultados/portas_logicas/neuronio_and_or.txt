@@ -1,0 +1,34 @@
+
+=================================================================
+RESULTADO DA PORTA LÓGICA (1 NEURÔNIO): AND
+=================================================================
+Pesos finais [w0 (bias), w1, w2]: [-0.312577  0.133669  0.247904]
+Épocas executadas: 3 | Erro por época: [4.0, 2.0, 0.0]
+Status: ✔ CONVERGIU na época 3
+
+--- Teste das 4 Amostras (AND) ---
+Entrada: (-1, -1) | Alvo: -1 | y_in: -0.6942 | Previsto: -1 | ✔ [OK]
+Entrada: (-1, +1) | Alvo: -1 | y_in: -0.1983 | Previsto: -1 | ✔ [OK]
+Entrada: (+1, -1) | Alvo: -1 | y_in: -0.4268 | Previsto: -1 | ✔ [OK]
+Entrada: (+1, +1) | Alvo: +1 | y_in: +0.0690 | Previsto: +1 | ✔ [OK]
+
+Acurácia Final: 4/4 (100.0%)
+[IMAGEM SALVA] resultados/portas_logicas/neuronio_and.png
+=================================================================
+
+=================================================================
+RESULTADO DA PORTA LÓGICA (1 NEURÔNIO): OR
+=================================================================
+Pesos finais [w0 (bias), w1, w2]: [0.287423 0.333669 0.047904]
+Épocas executadas: 1 | Erro por época: [0.0]
+Status: ✔ CONVERGIU na época 1
+
+--- Teste das 4 Amostras (OR) ---
+Entrada: (-1, -1) | Alvo: -1 | y_in: -0.0942 | Previsto: -1 | ✔ [OK]
+Entrada: (-1, +1) | Alvo: +1 | y_in: +0.0017 | Previsto: +1 | ✔ [OK]
+Entrada: (+1, -1) | Alvo: +1 | y_in: +0.5732 | Previsto: +1 | ✔ [OK]
+Entrada: (+1, +1) | Alvo: +1 | y_in: +0.6690 | Previsto: +1 | ✔ [OK]
+
+Acurácia Final: 4/4 (100.0%)
+[IMAGEM SALVA] resultados/portas_logicas/neuronio_or.png
+=================================================================

@@ -1,0 +1,108 @@
+
+========================================================================
+PORTA AND — SIGMOIDE BIPOLAR VS SIGMOIDE BINÁRIA VS TANGENTE HIPERBÓLICA (TANH)
+========================================================================
+Arquitetura: n=2, p=4, m=1 | Épocas: 4000
+
+[1] SIGMOIDE BIPOLAR (alvos -1 / +1)
+    Erro: época 1 = 1.755596 -> época final = 0.000248
+Entrada: (-1, -1) | Alvo: -1 | Saída y: -0.9998 | Classe: -1 | ✔ [OK]
+Entrada: (-1, +1) | Alvo: -1 | Saída y: -0.9881 | Classe: -1 | ✔ [OK]
+Entrada: (+1, -1) | Alvo: -1 | Saída y: -0.9882 | Classe: -1 | ✔ [OK]
+Entrada: (+1, +1) | Alvo: +1 | Saída y: +0.9853 | Classe: +1 | ✔ [OK]
+    Acurácia Sigmoide Bipolar: 100.0%
+
+[2] SIGMOIDE BINÁRIA (alvos 0 / 1)
+    Erro: época 1 = 0.431459 -> época final = 0.000922
+Entrada: (-1, -1) | Alvo:  0 | Saída y: +0.0014 | Classe:  0 | ✔ [OK]
+Entrada: (-1, +1) | Alvo:  0 | Saída y: +0.0212 | Classe:  0 | ✔ [OK]
+Entrada: (+1, -1) | Alvo:  0 | Saída y: +0.0214 | Classe:  0 | ✔ [OK]
+Entrada: (+1, +1) | Alvo:  1 | Saída y: +0.9695 | Classe:  1 | ✔ [OK]
+    Acurácia Sigmoide Binária: 100.0%
+
+[3] TANGENTE HIPERBÓLICA (TANH) (alvos -1 / +1)
+    Erro: época 1 = 1.807686 -> época final = 0.000055
+Entrada: (-1, -1) | Alvo: -1 | Saída y: -0.9999 | Classe: -1 | ✔ [OK]
+Entrada: (-1, +1) | Alvo: -1 | Saída y: -0.9944 | Classe: -1 | ✔ [OK]
+Entrada: (+1, -1) | Alvo: -1 | Saída y: -0.9944 | Classe: -1 | ✔ [OK]
+Entrada: (+1, +1) | Alvo: +1 | Saída y: +0.9931 | Classe: +1 | ✔ [OK]
+    Acurácia Tangente Hiperbólica (tanh): 100.0%
+
+--- Resumo da Comparação ---
+  Sigmoide Bipolar             -> Erro final: 0.000248 | Acurácia: 100.0%
+  Sigmoide Binária             -> Erro final: 0.000922 | Acurácia: 100.0%
+  Tangente Hiperbólica (tanh)  -> Erro final: 0.000055 | Acurácia: 100.0%
+[IMAGEM SALVA] resultados/comparacoes/mlp_and_bip_vs_bin_vs_tanh.png
+========================================================================
+
+========================================================================
+PORTA OR — SIGMOIDE BIPOLAR VS SIGMOIDE BINÁRIA VS TANGENTE HIPERBÓLICA (TANH)
+========================================================================
+Arquitetura: n=2, p=4, m=1 | Épocas: 4000
+
+[1] SIGMOIDE BIPOLAR (alvos -1 / +1)
+    Erro: época 1 = 2.493903 -> época final = 0.000263
+Entrada: (-1, -1) | Alvo: -1 | Saída y: -0.9841 | Classe: -1 | ✔ [OK]
+Entrada: (-1, +1) | Alvo: +1 | Saída y: +0.9883 | Classe: +1 | ✔ [OK]
+Entrada: (+1, -1) | Alvo: +1 | Saída y: +0.9883 | Classe: +1 | ✔ [OK]
+Entrada: (+1, +1) | Alvo: +1 | Saída y: +0.9998 | Classe: +1 | ✔ [OK]
+    Acurácia Sigmoide Bipolar: 100.0%
+
+[2] SIGMOIDE BINÁRIA (alvos 0 / 1)
+    Erro: época 1 = 0.615649 -> época final = 0.001083
+Entrada: (-1, -1) | Alvo:  0 | Saída y: +0.0357 | Classe:  0 | ✔ [OK]
+Entrada: (-1, +1) | Alvo:  1 | Saída y: +0.9785 | Classe:  1 | ✔ [OK]
+Entrada: (+1, -1) | Alvo:  1 | Saída y: +0.9794 | Classe:  1 | ✔ [OK]
+Entrada: (+1, +1) | Alvo:  1 | Saída y: +0.9992 | Classe:  1 | ✔ [OK]
+    Acurácia Sigmoide Binária: 100.0%
+
+[3] TANGENTE HIPERBÓLICA (TANH) (alvos -1 / +1)
+    Erro: época 1 = 3.407882 -> época final = 0.000059
+Entrada: (-1, -1) | Alvo: -1 | Saída y: -0.9923 | Classe: -1 | ✔ [OK]
+Entrada: (-1, +1) | Alvo: +1 | Saída y: +0.9946 | Classe: +1 | ✔ [OK]
+Entrada: (+1, -1) | Alvo: +1 | Saída y: +0.9947 | Classe: +1 | ✔ [OK]
+Entrada: (+1, +1) | Alvo: +1 | Saída y: +0.9999 | Classe: +1 | ✔ [OK]
+    Acurácia Tangente Hiperbólica (tanh): 100.0%
+
+--- Resumo da Comparação ---
+  Sigmoide Bipolar             -> Erro final: 0.000263 | Acurácia: 100.0%
+  Sigmoide Binária             -> Erro final: 0.001083 | Acurácia: 100.0%
+  Tangente Hiperbólica (tanh)  -> Erro final: 0.000059 | Acurácia: 100.0%
+[IMAGEM SALVA] resultados/comparacoes/mlp_or_bip_vs_bin_vs_tanh.png
+========================================================================
+
+========================================================================
+PORTA XOR — SIGMOIDE BIPOLAR VS SIGMOIDE BINÁRIA VS TANGENTE HIPERBÓLICA (TANH)
+========================================================================
+Arquitetura: n=2, p=4, m=1 | Épocas: 4000
+
+[1] SIGMOIDE BIPOLAR (alvos -1 / +1)
+    Erro: época 1 = 2.182643 -> época final = 0.001432
+Entrada: (-1, -1) | Alvo: -1 | Saída y: -0.9759 | Classe: -1 | ✔ [OK]
+Entrada: (-1, +1) | Alvo: +1 | Saída y: +0.9700 | Classe: +1 | ✔ [OK]
+Entrada: (+1, -1) | Alvo: +1 | Saída y: +0.9707 | Classe: +1 | ✔ [OK]
+Entrada: (+1, +1) | Alvo: -1 | Saída y: -0.9772 | Classe: -1 | ✔ [OK]
+    Acurácia Sigmoide Bipolar: 100.0%
+
+[2] SIGMOIDE BINÁRIA (alvos 0 / 1)
+    Erro: época 1 = 0.527113 -> época final = 0.009078
+Entrada: (-1, -1) | Alvo:  0 | Saída y: +0.0631 | Classe:  0 | ✔ [OK]
+Entrada: (-1, +1) | Alvo:  1 | Saída y: +0.9228 | Classe:  1 | ✔ [OK]
+Entrada: (+1, -1) | Alvo:  1 | Saída y: +0.9353 | Classe:  1 | ✔ [OK]
+Entrada: (+1, +1) | Alvo:  0 | Saída y: +0.0631 | Classe:  0 | ✔ [OK]
+    Acurácia Sigmoide Binária: 100.0%
+
+[3] TANGENTE HIPERBÓLICA (TANH) (alvos -1 / +1)
+    Erro: época 1 = 2.791988 -> época final = 0.000304
+Entrada: (-1, -1) | Alvo: -1 | Saída y: -0.9893 | Classe: -1 | ✔ [OK]
+Entrada: (-1, +1) | Alvo: +1 | Saída y: +0.9862 | Classe: +1 | ✔ [OK]
+Entrada: (+1, -1) | Alvo: +1 | Saída y: +0.9867 | Classe: +1 | ✔ [OK]
+Entrada: (+1, +1) | Alvo: -1 | Saída y: -0.9888 | Classe: -1 | ✔ [OK]
+    Acurácia Tangente Hiperbólica (tanh): 100.0%
+
+--- Resumo da Comparação ---
+  Sigmoide Bipolar             -> Erro final: 0.001432 | Acurácia: 100.0%
+  Sigmoide Binária             -> Erro final: 0.009078 | Acurácia: 100.0%
+  Tangente Hiperbólica (tanh)  -> Erro final: 0.000304 | Acurácia: 100.0%
+[IMAGEM SALVA] resultados/comparacoes/mlp_xor_bip_vs_bin_vs_tanh.png
+========================================================================

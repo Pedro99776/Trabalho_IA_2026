@@ -1,0 +1,114 @@
+[IMAGEM SALVA] resultados/fausett/dados/fausett_amostras_letras.png
+
+============================================================================
+CARACTERES DA FAUSETT — COMPARATIVO ENTRE FUNÇÕES DE ATIVAÇÃO (MLP)
+============================================================================
+Arquitetura: n=63 | p=15 | m=7 | Épocas: 500
+
+[SIGMOIDE BIPOLAR] Erro treino: época 1 = 48.5451 -> final = 0.0186
+  - Limpo    : 21/21 (100.0%)
+  - Ruído    : 21/21 (100.0%)
+  - Ruído 20 : 20/21 ( 95.2%)
+      ✘ Amostra 11: real = E | previsto = B
+
+  Matriz de Confusão (Ruído 20) — linhas=Real, colunas=Previsto:
+        A   B   C   D   E   J   K
+   A    3   0   0   0   0   0   0
+   B    0   3   0   0   0   0   0
+   C    0   0   3   0   0   0   0
+   D    0   0   0   3   0   0   0
+   E    0   1   0   0   2   0   0
+   J    0   0   0   0   0   3   0
+   K    0   0   0   0   0   0   3
+
+[SIGMOIDE BINÁRIA] Erro treino: época 1 = 13.9552 -> final = 0.0534
+  - Limpo    : 21/21 (100.0%)
+  - Ruído    : 21/21 (100.0%)
+  - Ruído 20 : 20/21 ( 95.2%)
+      ✘ Amostra 11: real = E | previsto = B
+
+  Matriz de Confusão (Ruído 20) — linhas=Real, colunas=Previsto:
+        A   B   C   D   E   J   K
+   A    3   0   0   0   0   0   0
+   B    0   3   0   0   0   0   0
+   C    0   0   3   0   0   0   0
+   D    0   0   0   3   0   0   0
+   E    0   1   0   0   2   0   0
+   J    0   0   0   0   0   3   0
+   K    0   0   0   0   0   0   3
+
+[TANH] Erro treino: época 1 = 50.6330 -> final = 0.0048
+  - Limpo    : 21/21 (100.0%)
+  - Ruído    : 21/21 (100.0%)
+  - Ruído 20 : 21/21 (100.0%)
+
+  Matriz de Confusão (Ruído 20) — linhas=Real, colunas=Previsto:
+        A   B   C   D   E   J   K
+   A    3   0   0   0   0   0   0
+   B    0   3   0   0   0   0   0
+   C    0   0   3   0   0   0   0
+   D    0   0   0   3   0   0   0
+   E    0   0   0   0   3   0   0
+   J    0   0   0   0   0   3   0
+   K    0   0   0   0   0   0   3
+
+[SOFTSIGN] Erro treino: época 1 = 50.0757 -> final = 0.8495
+  - Limpo    : 21/21 (100.0%)
+  - Ruído    : 21/21 (100.0%)
+  - Ruído 20 : 20/21 ( 95.2%)
+      ✘ Amostra 11: real = E | previsto = B
+
+  Matriz de Confusão (Ruído 20) — linhas=Real, colunas=Previsto:
+        A   B   C   D   E   J   K
+   A    3   0   0   0   0   0   0
+   B    0   3   0   0   0   0   0
+   C    0   0   3   0   0   0   0
+   D    0   0   0   3   0   0   0
+   E    0   1   0   0   2   0   0
+   J    0   0   0   0   0   3   0
+   K    0   0   0   0   0   0   3
+
+[RELU (ESC) + BIPOLAR (SAÍ)] Erro treino: época 1 = 46.0474 -> final = 0.0014
+  - Limpo    : 21/21 (100.0%)
+  - Ruído    : 21/21 (100.0%)
+  - Ruído 20 : 20/21 ( 95.2%)
+      ✘ Amostra 11: real = E | previsto = B
+
+  Matriz de Confusão (Ruído 20) — linhas=Real, colunas=Previsto:
+        A   B   C   D   E   J   K
+   A    3   0   0   0   0   0   0
+   B    0   3   0   0   0   0   0
+   C    0   0   3   0   0   0   0
+   D    0   0   0   3   0   0   0
+   E    0   1   0   0   2   0   0
+   J    0   0   0   0   0   3   0
+   K    0   0   0   0   0   0   3
+
+[LEAKY RELU (ESC) + BIPOLAR (SAÍ)] Erro treino: época 1 = 46.0697 -> final = 0.0015
+  - Limpo    : 21/21 (100.0%)
+  - Ruído    : 21/21 (100.0%)
+  - Ruído 20 : 20/21 ( 95.2%)
+      ✘ Amostra 11: real = E | previsto = B
+
+  Matriz de Confusão (Ruído 20) — linhas=Real, colunas=Previsto:
+        A   B   C   D   E   J   K
+   A    3   0   0   0   0   0   0
+   B    0   3   0   0   0   0   0
+   C    0   0   3   0   0   0   0
+   D    0   0   0   3   0   0   0
+   E    0   1   0   0   2   0   0
+   J    0   0   0   0   0   3   0
+   K    0   0   0   0   0   0   3
+
+--- Resumo Geral (Acurácia nos 3 Conjuntos) ---
+  Função                             | Erro Final |   Limpo |   Ruído | Ruído 20
+  ------------------------------------------------------------------------------
+  Sigmoide Bipolar                   |     0.0186 |  100.0% |  100.0% |    95.2%
+  Sigmoide Binária                   |     0.0534 |  100.0% |  100.0% |    95.2%
+  tanh                               |     0.0048 |  100.0% |  100.0% |   100.0%
+  Softsign                           |     0.8495 |  100.0% |  100.0% |    95.2%
+  ReLU (esc) + Bipolar (saí)         |     0.0014 |  100.0% |  100.0% |    95.2%
+  Leaky ReLU (esc) + Bipolar (saí)   |     0.0015 |  100.0% |  100.0% |    95.2%
+[IMAGEM SALVA] resultados/fausett/mlp_fausett_todas_ativacoes.png
+[TEXTO 3 COLUNAS SALVO] resultados/fausett/fausett_previsoes_3colunas.txt
+============================================================================

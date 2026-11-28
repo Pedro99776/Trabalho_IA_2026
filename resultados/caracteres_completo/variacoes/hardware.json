@@ -1,0 +1,8 @@
+{
+  "cpu": "AMD Ryzen 5 7600 6-Core Processor 3.80 GHz",
+  "nucleos_logicos": 12,
+  "sistema": "Windows 11",
+  "python": "3.14.6",
+  "numpy": "2.5.5",
+  "observacao": "treinos em 1 processo, um de cada vez, só CPU"
+}

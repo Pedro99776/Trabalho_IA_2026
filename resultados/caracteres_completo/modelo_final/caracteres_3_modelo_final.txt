@@ -1,0 +1,125 @@
+========================================================================================
+MODELO FINAL — CARACTERES COMPLETO (10x12, 26 LETRAS)
+========================================================================================
+  Modelo principal: 936 treino / 182 validação / 208 teste (seed 50)
+  Complemento     : 1144 treino / 182 validação, avaliado só nos CSVs do grupo
+  Configuração    : sigmoide_bipolar, 26 saídas, bias=True, p=60, pesos iniciais uniforme (auto), alpha=0.05, paciência=30, máximo de 500 épocas
+
+=== CONJUNTOS ===
+  Base original (X.npy)            : 1326 amostras (1118 treino+validação + 208 teste)
+  caracteres_completo_novos_testes : 260 amostras (10 por letra) | iguais a alguma do X.npy = 0
+  caracteres_fontes_novos_testes   : 258 amostras (3 a 11 por letra) | iguais a alguma do X.npy = 0
+
+========================================================================================
+MODELO PRINCIPAL (936 treino / 182 validação, seeds 50 a 54)
+========================================================================================
+Época    1 | erro treino =  1817.0276 (médio: 1.94127) | erro val = 312.2066 (médio: 1.71542) | ||ΔV|| = 3.9865 ||ΔW|| = 3.8120
+Época   10 | erro treino =   152.1443 (médio: 0.16255) | erro val =  65.1812 (médio: 0.35814) | ||ΔV|| = 1.2576 ||ΔW|| = 0.8278
+Época   20 | erro treino =    51.0181 (médio: 0.05451) | erro val =  54.9249 (médio: 0.30179) | ||ΔV|| = 0.5371 ||ΔW|| = 0.3351
+Época   30 | erro treino =    31.7845 (médio: 0.03396) | erro val =  55.9942 (médio: 0.30766) | ||ΔV|| = 0.2141 ||ΔW|| = 0.1652
+Época   40 | erro treino =    27.4982 (médio: 0.02938) | erro val =  55.9187 (médio: 0.30725) | ||ΔV|| = 0.1245 ||ΔW|| = 0.0906
+Época   50 | erro treino =    22.6574 (médio: 0.02421) | erro val =  57.8145 (médio: 0.31766) | ||ΔV|| = 0.1037 ||ΔW|| = 0.0783
+Parada antecipada na época 51 (melhor época: 21)
+  seed=50 | melhor época 21 de 51 (2.47s) | treino=98.6% | val=92.9% | teste=91.8% | novos testes=83.8% | novas fontes=95.0%
+  seed=51 | melhor época 62 de 92 (4.70s) | treino=99.6% | val=87.9% | teste=92.3% | novos testes=81.2% | novas fontes=95.0%
+  seed=52 | melhor época 386 de 416 (20.62s) | treino=99.5% | val=90.7% | teste=94.2% | novos testes=83.1% | novas fontes=95.0%
+  seed=53 | melhor época 30 de 60 (3.10s) | treino=98.6% | val=87.9% | teste=94.2% | novos testes=85.8% | novas fontes=96.5%
+  seed=54 | melhor época 41 de 71 (3.89s) | treino=99.1% | val=90.7% | teste=93.8% | novos testes=82.3% | novas fontes=96.5%
+
+=== ERRO QUADRÁTICO POR AMOSTRA (seed 50, pesos da melhor época) ===
+  Treino (936)        : 0.04655
+  Validação (182)     : 0.29255
+  Teste oficial (208) : 0.27443
+  Convergência dos pesos: ||ΔV|| caiu de 3.986 (época 1) para 0.120 (época 51); ||ΔW|| de 3.812 para 0.080
+
+--- Modelo Principal — Teste Oficial (208 amostras) ---
+  Acurácia (seed 50)  :  91.8% (191/208)
+  Média nas 5 seeds   : 93.27 ± 1.13% (de 91.8% a 94.2%)
+  Erro quadrático     : 0.27443 por amostra (mesmo erro do treino)
+  Só nas inéditas     :  91.0% (171/188)
+  Letras mais difíceis: M (6/8 = 75%), R (6/8 = 75%), F (7/8 = 88%), D (7/8 = 88%), G (7/8 = 88%)
+  Confusões principais: Z->C (1x), X->K (1x), W->Q (1x), R->N (1x), R->B (1x)
+
+--- Modelo Principal — Novos Testes (260 amostras) ---
+  Acurácia (seed 50)  :  83.8% (218/260)
+  Média nas 5 seeds   : 83.23 ± 1.73% (de 81.2% a 85.8%)
+  Erro quadrático     : 0.57117 por amostra (mesmo erro do treino)
+  Só nas inéditas     :  83.8% (218/260)
+  Letras mais difíceis: I (4/10 = 40%), Q (5/10 = 50%), U (5/10 = 50%), D (6/10 = 60%), J (7/10 = 70%)
+  Confusões principais: D->O (4x), I->J (3x), Q->O (2x), J->I (2x), I->L (2x)
+
+--- Modelo Principal — Novas Fontes (258 amostras) ---
+  Acurácia (seed 50)  :  95.0% (245/258)
+  Média nas 5 seeds   : 95.58 ± 0.85% (de 95.0% a 96.5%)
+  Erro quadrático     : 0.19264 por amostra (mesmo erro do treino)
+  Só nas inéditas     :  95.0% (245/258)
+  Letras mais difíceis: W (8/11 = 73%), M (9/11 = 82%), U (8/9 = 89%), F (9/10 = 90%), J (10/11 = 91%)
+  Confusões principais: W->V (1x), W->Q (1x), W->B (1x), U->B (1x), Q->A (1x)
+
+========================================================================================
+COMPLEMENTO COM A BASE INTEIRA (1144 treino / 182 validação, seeds 50 a 54)
+========================================================================================
+Época    1 | erro treino =  2188.1698 (médio: 1.91274) | erro val = 303.3265 (médio: 1.66663) | ||ΔV|| = 4.3099 ||ΔW|| = 4.1157
+Época   10 | erro treino =   150.6487 (médio: 0.13169) | erro val =  48.3293 (médio: 0.26555) | ||ΔV|| = 1.3179 ||ΔW|| = 0.8754
+Época   20 | erro treino =    56.2762 (médio: 0.04919) | erro val =  44.6734 (médio: 0.24546) | ||ΔV|| = 0.6846 ||ΔW|| = 0.3728
+Época   30 | erro treino =    32.7413 (médio: 0.02862) | erro val =  44.5829 (médio: 0.24496) | ||ΔV|| = 0.3050 ||ΔW|| = 0.1939
+Época   40 | erro treino =    25.5494 (médio: 0.02233) | erro val =  45.2434 (médio: 0.24859) | ||ΔV|| = 0.3282 ||ΔW|| = 0.1492
+Época   50 | erro treino =    22.3637 (médio: 0.01955) | erro val =  45.1488 (médio: 0.24807) | ||ΔV|| = 0.0775 ||ΔW|| = 0.0674
+Época   60 | erro treino =    21.3955 (médio: 0.01870) | erro val =  44.5763 (médio: 0.24492) | ||ΔV|| = 0.0717 ||ΔW|| = 0.0565
+Parada antecipada na época 65 (melhor época: 35)
+  seed=50 | melhor época 35 de 65 (3.76s) | treino=99.0% | val=92.9% | novos testes=84.6% | novas fontes=96.5%
+  seed=51 | melhor época 37 de 67 (3.82s) | treino=99.0% | val=92.9% | novos testes=84.2% | novas fontes=96.5%
+  seed=52 | melhor época 33 de 63 (3.69s) | treino=99.0% | val=91.2% | novos testes=85.0% | novas fontes=95.7%
+  seed=53 | melhor época 31 de 61 (3.68s) | treino=98.9% | val=91.8% | novos testes=81.5% | novas fontes=95.0%
+  seed=54 | melhor época 36 de 66 (4.07s) | treino=99.0% | val=95.6% | novos testes=83.8% | novas fontes=96.5%
+
+--- Complemento — Novos Testes (260 amostras) ---
+  Acurácia (seed 50)  :  84.6% (220/260)
+  Média nas 5 seeds   : 83.85 ± 1.36% (de 81.5% a 85.0%)
+  Erro quadrático     : 0.52925 por amostra (mesmo erro do treino)
+  Só nas inéditas     :  84.6% (220/260)
+  Letras mais difíceis: I (4/10 = 40%), Q (5/10 = 50%), U (5/10 = 50%), D (7/10 = 70%), J (7/10 = 70%)
+  Confusões principais: Q->O (3x), I->L (3x), J->I (2x), I->J (2x), X->Y (1x)
+
+--- Complemento — Novas Fontes (258 amostras) ---
+  Acurácia (seed 50)  :  96.5% (249/258)
+  Média nas 5 seeds   : 96.05 ± 0.69% (de 95.0% a 96.5%)
+  Erro quadrático     : 0.16043 por amostra (mesmo erro do treino)
+  Só nas inéditas     :  96.5% (249/258)
+  Letras mais difíceis: W (8/11 = 73%), Q (9/11 = 82%), F (9/10 = 90%), D (10/11 = 91%), M (10/11 = 91%)
+  Confusões principais: W->V (1x), W->U (1x), W->Q (1x), Q->V (1x), Q->O (1x)
+
+=== COMPLEMENTO (1144) MENOS PRINCIPAL (936), MÉDIA DAS 5 SEEDS ===
+  Novos Testes : +0.62 pontos
+  Novas Fontes : +0.47 pontos
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/teste_oficial/matriz_confusao_teste_oficial.png
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/teste_oficial/acuracia_por_letra_teste_oficial.png
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/teste_oficial/erros_teste_oficial.png
+[TEXTO 3 COLUNAS COMPLETO SALVO] resultados/caracteres_completo/modelo_final/teste_oficial/previsoes_3colunas_teste_oficial.txt
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/novos_testes/matriz_confusao_novos_testes.png
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/novos_testes/acuracia_por_letra_novos_testes.png
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/novos_testes/erros_novos_testes.png
+[TEXTO 3 COLUNAS COMPLETO SALVO] resultados/caracteres_completo/modelo_final/novos_testes/previsoes_3colunas_novos_testes.txt
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/fontes_novos_testes/matriz_confusao_fontes_novos_testes.png
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/fontes_novos_testes/acuracia_por_letra_fontes_novos_testes.png
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/fontes_novos_testes/erros_fontes_novos_testes.png
+[TEXTO 3 COLUNAS COMPLETO SALVO] resultados/caracteres_completo/modelo_final/fontes_novos_testes/previsoes_3colunas_fontes_novos_testes.txt
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/complemento_base_completa/curva_erro_complemento.png
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/complemento_base_completa/novos_testes/matriz_confusao_novos_testes.png
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/complemento_base_completa/novos_testes/acuracia_por_letra_novos_testes.png
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/complemento_base_completa/novos_testes/erros_novos_testes.png
+[TEXTO 3 COLUNAS COMPLETO SALVO] resultados/caracteres_completo/modelo_final/complemento_base_completa/novos_testes/previsoes_3colunas_novos_testes.txt
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/complemento_base_completa/fontes_novos_testes/matriz_confusao_fontes_novos_testes.png
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/complemento_base_completa/fontes_novos_testes/acuracia_por_letra_fontes_novos_testes.png
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/complemento_base_completa/fontes_novos_testes/erros_fontes_novos_testes.png
+[TEXTO 3 COLUNAS COMPLETO SALVO] resultados/caracteres_completo/modelo_final/complemento_base_completa/fontes_novos_testes/previsoes_3colunas_fontes_novos_testes.txt
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/graficos/curva_erro_modelo_principal.png
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/graficos/convergencia_pesos_modelo_principal.png
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/graficos/amostras_novos_testes.png
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/graficos/amostras_fontes_novos_testes.png
+[IMAGEM SALVA] resultados/caracteres_completo/modelo_final/graficos/comparativo_desempenho_final.png
+
+[CSV SALVO] resultados/caracteres_completo/modelo_final/avaliacao_5_seeds.csv
+[CSV SALVO] resultados/caracteres_completo/modelo_final/resumo_avaliacao_final.csv
+
+[CONCLUÍDO] Arquivos gravados em: C:\Users\Pedro\Trabalho_MLP_IA\resultados\caracteres_completo\modelo_final | Tempo total: 62.08 s

@@ -1,0 +1,6 @@
+modelo,conjunto,n_amostras,acertos_seed50,erros_seed50,acuracia_seed50_pct,erro_medio_seed50,acuracia_ineditas_seed50_pct,media_5seeds_pct,desvio_5seeds_pct,min_5seeds_pct,max_5seeds_pct
+Principal (936/182),Teste Oficial (208),208,191,17,91.83,0.27443,90.96,93.27,1.13,91.83,94.23
+Principal (936/182),Novos Testes (260),260,218,42,83.85,0.57117,83.85,83.23,1.73,81.15,85.77
+Principal (936/182),Novas Fontes (258),258,245,13,94.96,0.19264,94.96,95.58,0.85,94.96,96.51
+Complemento (1144/182),Novos Testes (260),260,220,40,84.62,0.52925,84.62,83.85,1.36,81.54,85.0
+Complemento (1144/182),Novas Fontes (258),258,249,9,96.51,0.16043,96.51,96.05,0.69,94.96,96.51
